@@ -1,0 +1,422 @@
+{
+  "auto_download": false,
+  "binary_mirror_permitted": false,
+  "client_runtime_ready": false,
+  "closed_beta_candidate_complete": false,
+  "contains_game_files": false,
+  "document_kind": "OFFICIAL_UPSTREAM_LINK_REFERENCE_ONLY",
+  "is_installer_manifest": false,
+  "is_modpack": false,
+  "official_file_references": [
+    {
+      "expected_bytes": 75804,
+      "expected_sha512": "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937",
+      "official_file_name": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "official_version_page": "https://modrinth.com/mod/appleskin/version/uAKA6Laj",
+      "recorded_release": "3.0.9+mc1.21"
+    },
+    {
+      "expected_bytes": 584731,
+      "expected_sha512": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f",
+      "official_file_name": "architectury-13.0.12-neoforge.jar",
+      "official_version_page": "https://modrinth.com/mod/architectury-api/version/xGfBrBzj",
+      "recorded_release": "13.0.12+neoforge"
+    },
+    {
+      "expected_bytes": 19964709,
+      "expected_sha512": "b0b378a1178cd339f0278cce2352a950300738510efb3070b9c91cd3df420948fd35f7c6a0dfec5937cb1f39680bf744b1936928054e130cb99ec670c73bf62a",
+      "official_file_name": "ars_nouveau-1.21.1-5.14.0.jar",
+      "official_version_page": "https://modrinth.com/mod/ars-nouveau/version/QdnXYimH",
+      "recorded_release": "5.14.0"
+    },
+    {
+      "expected_bytes": 66003,
+      "expected_sha512": "0e3706208a190543d37d9bfb70edad726295e9d7f3c6f9bf5861751fccf66e1fdd93e19a2f325327b899260c4b5228a36751ce5d3aa76828a7bc35d330fe35cb",
+      "official_file_name": "ars_qol-1.2.1.jar",
+      "official_version_page": "https://modrinth.com/mod/ars-qol/version/Q8LZvWxc",
+      "recorded_release": "1.2.1"
+    },
+    {
+      "expected_bytes": 106818,
+      "expected_sha512": "c4913c65101dfd638d160638a560b86d0fb44cfd24e11c6a9dec1d8fa459f234d7bfd3d231f25bcde73d917b6dac3ec8032b33dc035496789308b90ab932a0b7",
+      "official_file_name": "ars_structurize-1.1.3-neoforge-1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/ars-structurize/version/ECTUTi9O",
+      "recorded_release": "1.1.3"
+    },
+    {
+      "expected_bytes": 120451,
+      "expected_sha512": "e1da13185d03936adc9fc96162348081c7b788bdf77175758b26b805198d129ab9de761324b21afd6bdf76f1af2ad51b954dcea05389c0fa91e80d8c87a83498",
+      "official_file_name": "ars_unification-1.2.23.jar",
+      "official_version_page": "https://modrinth.com/mod/ars-unification/version/E5Vq5S86",
+      "recorded_release": "1.2.23"
+    },
+    {
+      "expected_bytes": 52666,
+      "expected_sha512": "90498da9cd5070bf7da76396c765cb4c6b01d5d5e147f561cfbb45270a537745a87e26628674469688ecc53581f82d7090994e70ae2e1608bded13043edca4ef",
+      "official_file_name": "arsnumerichud-1.0.2.jar",
+      "official_version_page": "https://modrinth.com/mod/ars-numerichud/version/sqXEwItv",
+      "recorded_release": "1.0.2"
+    },
+    {
+      "expected_bytes": 37653,
+      "expected_sha512": "05b5cdad948d1735eab7a67a16aaf32814678c392014ec2ada61b8341c0ed1c1ac181cab1de9da3f2c4632592f4a1a5db254bd0543e6778897c8ccd260894142",
+      "official_file_name": "better-advanced-tooltips-2101.1.0-build.5.jar",
+      "official_version_page": "https://modrinth.com/mod/better-advanced-tooltips/version/uPFbnD32",
+      "recorded_release": "2101.1.0-build.5"
+    },
+    {
+      "expected_bytes": 340572,
+      "expected_sha512": "2db769dd723f243a21e1881e7c9f825e9c193da6f2bed454b70cb6fa9e51c57f63fdcf017c0657bbd26f7bba30815413e27c74d3c7be0783390a96ee9baa4bf7",
+      "official_file_name": "Chunky-NeoForge-1.4.23.jar",
+      "official_version_page": "https://modrinth.com/mod/chunky/version/LuFhm4eU",
+      "recorded_release": "1.4.23"
+    },
+    {
+      "expected_bytes": 1163890,
+      "expected_sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d",
+      "official_file_name": "cloth-config-15.0.140-neoforge.jar",
+      "official_version_page": "https://modrinth.com/mod/cloth-config/version/izKINKFg",
+      "recorded_release": "15.0.140+neoforge"
+    },
+    {
+      "expected_bytes": 18382,
+      "expected_sha512": "314d8d8e640d73041f27e0f3f2cad7aad8b4c77dbd7fb31700ef7760362261f77085eed5289555c725d99c3f47a114e7290cd608f39c9f0f12ef74958463bdcc",
+      "official_file_name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "official_version_page": "https://modrinth.com/mod/clumps/version/jo7lDoK4",
+      "recorded_release": "19.0.0.1"
+    },
+    {
+      "expected_bytes": 77540,
+      "expected_sha512": "b7d2cec22a40642db9669fedd054a0277fb1f5c7750a89b5fbb3fabeae33e2a21ef1d89d1e87892c0b46fdaa4bdd4e74087bf375bf1d3f22f1492efa5406f916",
+      "official_file_name": "Controlling-neoforge-1.21.1-19.0.7.jar",
+      "official_version_page": "https://modrinth.com/mod/controlling/version/oxEkNE0l",
+      "recorded_release": "19.0.7"
+    },
+    {
+      "expected_bytes": 256780,
+      "expected_sha512": "22261271a46bdbbf8b27bf34304abe69561612d5c3b56947170910948426566b812b3f72153880b64a223fff5858b5ae1e8290d46deb9271ecf6dc88b0ba3f9b",
+      "official_file_name": "corpse-neoforge-1.21.1-1.1.22.jar",
+      "official_version_page": "https://modrinth.com/mod/corpse/version/SElnDbg1",
+      "recorded_release": "neoforge-1.21.1-1.1.22"
+    },
+    {
+      "expected_bytes": 19123767,
+      "expected_sha512": "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b",
+      "official_file_name": "create-1.21.1-6.0.10.jar",
+      "official_version_page": "https://modrinth.com/mod/create/version/UjX6dr61",
+      "recorded_release": "6.0.10+mc1.21.1"
+    },
+    {
+      "expected_bytes": 33133981,
+      "expected_sha512": "e28026fd6447b997f2c9b81c1d939094cf26c5c8572c6194b65282106f17257729efaecec670d0f2c84c6d7b2160102b08abb4e5822cf0fc01a4f4c74e5640a8",
+      "official_file_name": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "official_version_page": "https://modrinth.com/mod/create-aeronautics/version/demX2roU",
+      "recorded_release": "1.3.3+mc1.21.1"
+    },
+    {
+      "expected_bytes": 1819221,
+      "expected_sha512": "599e072de61ee1c0dc70da087b493948cb58752c50b511a130dde7c5e13fd88c9816de0aa06e08e56b0d020a9d3975d07a39c151756176e38c27ecea46ffbd28",
+      "official_file_name": "create-gunsmithing-1.21.1-1.4.9.jar",
+      "official_version_page": "https://modrinth.com/mod/cgs/version/AmBZCjMo",
+      "recorded_release": "1.4.9"
+    },
+    {
+      "expected_bytes": 6806594,
+      "expected_sha512": "05dd0871ae5813b4cc395be5a667e93ffd85e50a86543744331257dd65ea9ba3b801486c557d1687bf114fe446e5265ab10fce606c499f25b313d8af561641f4",
+      "official_file_name": "create_connected-1.3.4-mc1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/create-connected/version/nu0SRAzo",
+      "recorded_release": "1.3.4-mc1.21.1"
+    },
+    {
+      "expected_bytes": 551681,
+      "expected_sha512": "9f7798a20a520707704eb09d1463041ebdbb418dd14fff540c062b7abe1611861e322455ee6f612e4e76b416774f22c610be6bfc66caa856f66ae26a9c864e88",
+      "official_file_name": "create_hypertube-0.6.1-NEOFORGE.jar",
+      "official_version_page": "https://modrinth.com/mod/hypertube/version/j9cqY9tG",
+      "recorded_release": "0.6.1"
+    },
+    {
+      "expected_bytes": 5736688,
+      "expected_sha512": "ec7901d75bf16ca6c1f0507840a0d8e65629e67940b4959401d776b68e45ef3c4e07c329a2507cb9ec70eb1ea4e1bbaf84435585e28e04acc40ce08f0313802a",
+      "official_file_name": "create_radar-5.1.3-1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/create-radars/version/ayKJWhGv",
+      "recorded_release": "5.1.3-1.21.1"
+    },
+    {
+      "expected_bytes": 235239,
+      "expected_sha512": "2a1d1e6e27aa0744d131ad12dcc4e3bcae2d5d10c620cc566cb0300c63a66bced1c55be0b636998f3773e3a7b384e74ef06395ec7ee6a90649f7702c9a893b0d",
+      "official_file_name": "create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/create-ultimate-factory/version/AEMRNsNS",
+      "recorded_release": "2.2.4"
+    },
+    {
+      "expected_bytes": 1772844,
+      "expected_sha512": "f3a3ddb5600189da818fc71ea659d17f0d1097c5ad664433eed400b3ecc67d0f9305b348e5b7c5fd872d7a6e51330c7158b3181e77192c576c205a74dd0298ff",
+      "official_file_name": "createaddition-1.7.2.jar",
+      "official_version_page": "https://modrinth.com/mod/createaddition/version/hsjVajlP",
+      "recorded_release": "neoforge-1.21.1-1.7.2"
+    },
+    {
+      "expected_bytes": 3771506,
+      "expected_sha512": "24f414dfbb973a0f4d9c9b2aa059edc7bed4d23b4f39eb1f7d23a1d6b437e3b5d64cca6e4b85ff7eb2815743fa711d54ad652bffe96d1eb1234544716006440d",
+      "official_file_name": "createbigcannons-5.11.7+mc.1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/create-big-cannons/version/bOiDu0LS",
+      "recorded_release": "5.11.7"
+    },
+    {
+      "expected_bytes": 3155795,
+      "expected_sha512": "af43bdbceb4b3443833ee8e97ff7b516516c3bd785efb7e4fd6befb436f65964e53ead3bec77a45ef86ebb2d8057f9cd6c85fda2eff87707c2c7becd0e3c85fb",
+      "official_file_name": "createdieselgenerators-1.21.1-1.3.16.jar",
+      "official_version_page": "https://modrinth.com/mod/create-diesel-generators/version/yzsE99E2",
+      "recorded_release": "1.21.1-1.3.16"
+    },
+    {
+      "expected_bytes": 250901,
+      "expected_sha512": "ed90c19f6e265a3862a2c96d95e9b204cb3b3be8b781d8364d0a2aea4d70877f5fe66056354da0fed2eb35fde22c6e4c2801b0cf31d8d7157e4933f1d8913233",
+      "official_file_name": "createtransmission-1.2.2+neoforge-create6-1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/create-transmission/version/dOsq88jX",
+      "recorded_release": "1.2.2+neoforge-create6-1.21.1"
+    },
+    {
+      "expected_bytes": 411707,
+      "expected_sha512": "1453d7c970f37b357967dbdad080ed107e90eea2b151e88a5e51b271a38ac72686d47a328fb8b3125cb8c6069130b72ac4b1c023f18ba5244f7550e4599bf8a4",
+      "official_file_name": "curios-neoforge-9.6.0+1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/curios/version/KJsZIQrT",
+      "recorded_release": "9.6.0+1.21.1"
+    },
+    {
+      "expected_bytes": 220193,
+      "expected_sha512": "8eb18a280b265e598540306275b51a165836f4b14c6c703b6ced11fcac50bfab439e4deb69e222f62614a9f15fa0ef58e5bd84e20e37ae57755d9c2f8b134057",
+      "official_file_name": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "official_version_page": "https://modrinth.com/mod/dynamic-fps/version/T238FZpQ",
+      "recorded_release": "3.11.4"
+    },
+    {
+      "expected_bytes": 121559,
+      "expected_sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
+      "official_file_name": "ferritecore-7.0.3-neoforge.jar",
+      "official_version_page": "https://modrinth.com/mod/ferrite-core/version/x7kQWVju",
+      "recorded_release": "7.0.3-neoforge"
+    },
+    {
+      "expected_bytes": 1137632,
+      "expected_sha512": "06cfa2acdde8320ca19edf3f49e7a3860cc079bbad02fda493459109d745da237e19ff6a28d879d4c863ea4cd24d83b193ec82dd351540ad27991e239f1e7a72",
+      "official_file_name": "freecam-neoforge-1.3.0+mc1.21.jar",
+      "official_version_page": "https://modrinth.com/mod/freecam/version/ROfcbxxe",
+      "recorded_release": "1.3.0+mc1.21.1"
+    },
+    {
+      "expected_bytes": 639024,
+      "expected_sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
+      "official_file_name": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "official_version_page": "https://modrinth.com/mod/geckolib/version/k7D9pAsm",
+      "recorded_release": "4.9.6"
+    },
+    {
+      "expected_bytes": 368896,
+      "expected_sha512": "c115cad7b060373fc597aae08c685e2d56f173b88b792a4a2c229e222f8da293b99865e9553cf716483d3c3d6a18f31c51c5dd55be22d4625ed2c962d7b94fd0",
+      "official_file_name": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/immediatelyfast/version/EJzmEPZV",
+      "recorded_release": "1.6.15+1.21.1-neoforge"
+    },
+    {
+      "expected_bytes": 738061,
+      "expected_sha512": "c26cc015e2282eaad9e8810e78bbb418cdfeb4393734ef7bcfeafa8217769fdf297b03e11613457a34f06350f8ef6984c118dfb7324f8dd22a95cbc65db4ddf4",
+      "official_file_name": "Jade-1.21.1-NeoForge-15.11.0.jar",
+      "official_version_page": "https://modrinth.com/mod/jade/version/j3kLnyzH",
+      "recorded_release": "15.11.0+neoforge"
+    },
+    {
+      "expected_bytes": 7104181,
+      "expected_sha512": "ba1534370217b888f4cec4381139029745ff99339fe8b0a787c10d9aa1544d178fa621766a26b01a4ea6503a249e1a3ae20275de5787aa107dff4ac007d9a9e8",
+      "official_file_name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "official_version_page": "https://modrinth.com/mod/jei/version/Eynzc0hl",
+      "recorded_release": "19.76.1.484"
+    },
+    {
+      "expected_bytes": 4329146,
+      "expected_sha512": "0c989c68f11ffcd2c2d83d5544491c678afbcb41076467065e7fbec54c6f80d1425e56a7ba7ad6916766212eae8c521bd7ad743d5b84f87ff0e281d78d68a879",
+      "official_file_name": "journeymap-neoforge-1.21.1-6.0.10.jar",
+      "official_version_page": "https://modrinth.com/mod/journeymap/version/8eitHTkG",
+      "recorded_release": "1.21.1-6.0.10+neoforge"
+    },
+    {
+      "expected_bytes": 168109,
+      "expected_sha512": "4e673b1dadfb4c84cf0ad113b4199d8c9ef8677fbc4fc27e403cc2b0ab481e261d8d4b46383ce845c7063bfdc0aba3f87008b36cb9c5ec2edd272984b0ea6b17",
+      "official_file_name": "justzoom_neoforge_3.1.0_MC_1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/just-zoom/version/Ha3713r0",
+      "recorded_release": "3.1.0-1.21.1-neoforge"
+    },
+    {
+      "expected_bytes": 1030521,
+      "expected_sha512": "7bae7eb68b0132556e23420f5f20c52456482d53f5e3c6354c393c7ee7b33b48059b740cedb01eacd0847af2cf0182312b660660e0deeb780638471438d67002",
+      "official_file_name": "kaleidoscope_nether-1.1.4-neoforge+mc1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/kaleidoscope-nether/version/Xk6e2JID",
+      "recorded_release": "1.1.4-neoforge+mc1.21.1"
+    },
+    {
+      "expected_bytes": 3696498,
+      "expected_sha512": "426dcca05c564c1235caf90382222d76bedfe82bc788ac744b16025808d8192899f9b33db1425b5e083c73851428edd7ed02a3212f687c7f309f0a2ce56ea2cf",
+      "official_file_name": "kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/kaleidoscope-cookery/version/COtTVhOl",
+      "recorded_release": "1.7.0-neoforge+mc1.21.1"
+    },
+    {
+      "expected_bytes": 618842,
+      "expected_sha512": "378bd12e3c32329abbae5cd514e1d1cc2a3cc3a45979fedb1d4e4c0a6732bdcf4b7d1bf7f7a112074bf288957edf86152c9c090a27d1d5de84a9a7825d3d6511",
+      "official_file_name": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+      "official_version_page": "https://modrinth.com/mod/konkrete/version/stJDU839",
+      "recorded_release": "1.9.9-1.21-neoforge"
+    },
+    {
+      "expected_bytes": 7364729,
+      "expected_sha512": "64a26f73e3299ad09b350d3421e3f97a5ccd158d1936fb50fc57f3c88bf6fd33814568bf43a0886f79ada4be65d65d232d9e20a901833150ec5b89a01c46d459",
+      "official_file_name": "kotlinforforge-5.13.0-all.jar",
+      "official_version_page": "https://modrinth.com/mod/kotlin-for-forge/version/9ZlVvei8",
+      "recorded_release": "5.13.0"
+    },
+    {
+      "expected_bytes": 774220,
+      "expected_sha512": "2735da2088b88a8bdcd4ad02a2b6fffbfd3925557cefd4fa54b5477dfb9e582ea7f521300c060f57dff1325dd21bff276b7333363ad3371ed6893e3de9eca9cd",
+      "official_file_name": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/lithium/version/DDUrRVCA",
+      "recorded_release": "mc1.21.1-0.15.4-neoforge"
+    },
+    {
+      "expected_bytes": 1075929,
+      "expected_sha512": "7496051c1ba98f8801b8eb81773d1baec16166c3d2c5682476bd6f9433f794095099cea609fd5610525edb7c450b1bacd0011a31763e91c77c9a0034c8245ca3",
+      "official_file_name": "lootr-neoforge-1.21.1-1.11.38.127.jar",
+      "official_version_page": "https://modrinth.com/mod/lootr/version/SPOrIzX8",
+      "recorded_release": "1.21.1-1.11.38.127"
+    },
+    {
+      "expected_bytes": 5131117,
+      "expected_sha512": "0c4f3bc823d681ad9cb00895d348d2b414201c4d397ca3aa6427b45b8d2b369e0bae8c1f354a9541e4205dadb58c49203d3570e2433d772c3eef1227bc8bfa5a",
+      "official_file_name": "mahoutsukai-1.21.1-v1.36.31.jar",
+      "official_version_page": "https://modrinth.com/mod/mahou-tsukai/version/GrYWbBFj",
+      "recorded_release": "1.36.31"
+    },
+    {
+      "expected_bytes": 347249,
+      "expected_sha512": "e3576344d96b4734d35c7ceb969020ef728a666b771fb6da0465d08d940daff3c48352f6f3ca989edbe7fff57737d2fea4621f6422e858f95efe9fa70b46dfb2",
+      "official_file_name": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+      "official_version_page": "https://modrinth.com/mod/mezzconfig/version/V6oWFnxW",
+      "recorded_release": "0.7.1"
+    },
+    {
+      "expected_bytes": 643128,
+      "expected_sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90",
+      "official_file_name": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/modernfix/version/bxqTIGhS",
+      "recorded_release": "5.28.0+mc1.21.1"
+    },
+    {
+      "expected_bytes": 2434122,
+      "expected_sha512": "50385b0f48082c2d6739bea46129f312a5f3467290f43e38160e5d7bcd32b0f13018a1dbcc7f85593de8a1aff3897acc282b5ba162dbbf7858780cd44d0adf60",
+      "official_file_name": "modonomicon-1.21.1-neoforge-1.123.3.jar",
+      "official_version_page": "https://modrinth.com/mod/modonomicon/version/xX1jwjiI",
+      "recorded_release": "1.21.1-1.123.3"
+    },
+    {
+      "expected_bytes": 73938,
+      "expected_sha512": "f95c0cc881211ee0442434976775e07aae40b4a2ba4e3a85455bc57ca9d3c991e239cd98374a8abd442dc9c378dcd9001e2caa1bf69991d424b5652dd7f3483b",
+      "official_file_name": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "official_version_page": "https://modrinth.com/mod/mouse-tweaks/version/9I21YYxf",
+      "recorded_release": "1.21-2.26.1-neoforge"
+    },
+    {
+      "expected_bytes": 3965533,
+      "expected_sha512": "fd164c5368be552237c327978d3c53f3e9208812438d97471382c3bb21b5e272e4cef2c466784ea8c169a6d1e979dd6e4ceb957a444f5590c3f43d7c16e48544",
+      "official_file_name": "ntgl-1.21.1-3.2.0.jar",
+      "official_version_page": "https://modrinth.com/mod/ntgl/version/zd7xJnqO",
+      "recorded_release": "3.2.0"
+    },
+    {
+      "expected_bytes": 6963111,
+      "expected_sha512": "6ac69af2ba5d2cb4699d0127eeb10199aa7479c3c2ecc30057c0d0ff10a44f40c4a82faac6606a4423aa6d67ed1960b15d13ad04d7a83053215239b53b91fc48",
+      "official_file_name": "occultism-1.21.1-neoforge-1.228.0.jar",
+      "official_version_page": "https://modrinth.com/mod/occultism/version/fIdAPPpW",
+      "recorded_release": "1.21.1-neoforge-1.228.0"
+    },
+    {
+      "expected_bytes": 646777,
+      "expected_sha512": "0b5c172db9a6eeecb5ca44b359a83548c3a60be7ff313959acdfc1e5b8039736c18e57e947d435b52d06da31159d2d02ea36e5742668dbc826308a4c99e4039f",
+      "official_file_name": "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "official_version_page": "https://modrinth.com/mod/patchouli/version/BIogJv2D",
+      "recorded_release": "1.21.1-93-neoforge"
+    },
+    {
+      "expected_bytes": 203149,
+      "expected_sha512": "fc00450fb6c95ec1779021bdc726122dacb5915c6baddaacc981cd221b01b8db35f2a0dfde5d6fa6766d877266dc82f58854f571ea53cc5c4d468b80e1548a5f",
+      "official_file_name": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/playeranimator/version/HJZB6bmA",
+      "recorded_release": "2.0.4+1.21.1-forge"
+    },
+    {
+      "expected_bytes": 6170718,
+      "expected_sha512": "c61cde1fdfbfc25e270240d9aa9ad33d2b550393eca137ff1f4fd0ceb5797af53ddee2cd658df55caf7eaf954b65d61f5cbff740639afa42a2e6123276e94856",
+      "official_file_name": "Quick Skin - NeoForge - 1.21.1-5.0.2.jar",
+      "official_version_page": "https://modrinth.com/mod/quick-skin/version/Y863HK0w",
+      "recorded_release": "mc1.21.1-v5.0.2-neoforge"
+    },
+    {
+      "expected_bytes": 980936,
+      "expected_sha512": "e3d92f663bc07872a83b0a6474b30a75230e9f92a2844fd98da1842ec9a79712bcb7d8e76574cc11ae3aeceb47f2933c60ddd6cf41f3ad7027bd573623730945",
+      "official_file_name": "rhino-2101.2.8-build.91.jar",
+      "official_version_page": "https://modrinth.com/mod/rhino/version/SqkDvOLG",
+      "recorded_release": "2101.2.8-build.91+Rhino-1.21"
+    },
+    {
+      "expected_bytes": 76369,
+      "expected_sha512": "6d64c84505a5a8fbb96d106603065465c5a2314ec09636900c5c1a31014c12fa68f1a41e758313cbf0d6f95d9a1f53bd67339020f7d8db0e184c23f66aee0330",
+      "official_file_name": "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+      "official_version_page": "https://modrinth.com/mod/rpl/version/hZ6B2Z0x",
+      "recorded_release": "2.1.2"
+    },
+    {
+      "expected_bytes": 12986135,
+      "expected_sha512": "76d293ce751a01cb9c095a3659b0a41e03e005480bc9d76dfdc73ec7c2eabf7923740c7b077921d42616673c496cd5143569f2085ddcebe174fd91d81e2a04b8",
+      "official_file_name": "sable-neoforge-1.21.1-2.0.6.jar",
+      "official_version_page": "https://modrinth.com/mod/sable/version/fg9dTRz9",
+      "recorded_release": "2.0.6+mc1.21.1"
+    },
+    {
+      "expected_bytes": 77326,
+      "expected_sha512": "d0824bac1900142ac9a53e68f7ec3b4c0d33d9366bbd3f1d0d93eed860e5eb6b5e6f5a215a69bfffa70bcb48573ff49b5a12bbaa96096ceac6636000d506027a",
+      "official_file_name": "Searchables-neoforge-1.21.1-1.0.2.jar",
+      "official_version_page": "https://modrinth.com/mod/searchables/version/iEE85X0w",
+      "recorded_release": "1.0.2"
+    },
+    {
+      "expected_bytes": 1289433,
+      "expected_sha512": "df625b7c9d33800e15402751b5802125fccc0bbf235cdc27afc337b27ba6471873d59d4a162123e8f6ef335a503251c5dfed62bd402c8385a5f538b35c8c4578",
+      "official_file_name": "signpost-neoforge-1.21.1-2.04.1.jar",
+      "official_version_page": "https://modrinth.com/mod/signpost/version/C227pNIJ",
+      "recorded_release": "2.04.1"
+    },
+    {
+      "expected_bytes": 1291418,
+      "expected_sha512": "2a689e1b1e16acc790c011b42ec21958956207c3b49cb99cb5c006e639786adf1cc36559f9840e2c1d27485c00da9712d34020fa4279eb6810eaa54bf20b19b0",
+      "official_file_name": "sodium-neoforge-0.8.12+mc1.21.1.jar",
+      "official_version_page": "https://modrinth.com/mod/sodium/version/S3DUMfBo",
+      "recorded_release": "mc1.21.1-0.8.12-neoforge"
+    },
+    {
+      "expected_bytes": 832060,
+      "expected_sha512": "3592f7108a1f20539f98b74c66b52d4fb989a1bc8c15faaa95008a5aecd451bcdfba4a100b41c8bab992f96765ad789dd2b14b0171dc3715ff67916295ec23c5",
+      "official_file_name": "vortylib-neoforge-1.3.1.jar",
+      "official_version_page": "https://modrinth.com/mod/vortylib/version/azkgCru0",
+      "recorded_release": "1.3.1"
+    },
+    {
+      "expected_bytes": 2223946,
+      "expected_sha512": "c1d959c89e156e7d0a3678f0424d2c2326acc84129582ab33b369dba5a02fcf44176c63ad980920ae4c0f77f1aee6b4831c794135d0dd279780a3d23e5c749ca",
+      "official_file_name": "weaversparadise-1.6.4.jar",
+      "official_version_page": "https://modrinth.com/mod/weavers-paradise/version/ua1037dF",
+      "recorded_release": "1.6.4"
+    }
+  ],
+  "target_platform_for_reference": {
+    "loader": "NeoForge",
+    "minecraft": "1.21.1"
+  }
+}
