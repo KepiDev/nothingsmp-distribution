@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "latestVersion": "0.1.0",
+  "full": {
+    "asset": "update-0.1.0.zip",
+    "sha256": "8613f580ce928a526e0bd1ba734819ce88ddd0aac7ce0b233f16e67b71fe1e2b",
+    "size": 362
+  },
+  "patches": []
+}
